@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>AquaVista Apartments · Jagodina</title>
+  <meta name="description" content="AquaVista Apartments, Jagodina. Tri spa apartmana sa privatnim đakuzijem i saunom u sobi. Demo sajt.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23146E8C'/%3E%3Cpath d='M12 40c6-6 12-6 18 0s12 6 18 0' fill='none' stroke='%23F4E4C4' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M12 28c6-6 12-6 18 0s12 6 18 0' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#apartmani">Preskoči na apartmane</a>
+
+  <header class="site-header" id="vrh">
+    <div class="wrap header-inner">
+      <a class="brand" href="#vrh" aria-label="AquaVista Apartments">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><path d="M4 20c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M4 13c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>AquaVista</strong>
+          <span>Apartments · Jagodina</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Glavna navigacija">
+        <a href="#apartmani">Apartmani</a>
+        <a href="#spa">Spa i sadržaj</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#lokacija">Lokacija</a>
+        <a href="#upit">Upit</a>
+        <a class="nav-phone" href="tel:+381638361026">+381 63 836 10 26</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+381638361026">+381 63 836 10 26</a>
+        <button class="burger" id="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Otvori meni">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="rezervacija">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="hero-place">K Kompleks · Jagodina</p>
+        <h1>AquaVista Apartments</h1>
+        <p class="hero-sub">Tri spa apartmana sa privatnim đakuzijem i saunom u sobi, blizu centra Jagodine i Akva-parka.</p>
+        <p class="hero-rating"><strong>9,9</strong> izuzetna ocena gostiju</p>
+
+        <form class="bookbar" id="heroBook" novalidate>
+          <label class="field">
+            <span>Datum dolaska</span>
+            <input type="date" id="heroIn" name="dolazak" required>
+          </label>
+          <label class="field">
+            <span>Datum odlaska</span>
+            <input type="date" id="heroOut" name="odlazak" required>
+          </label>
+          <label class="field">
+            <span>Izbor apartmana</span>
+            <select id="heroApt" name="apartman">
+              <option value="sva">Sva 3 apartmana</option>
+              <option value="aqua1">Apartman Aqua 1</option>
+              <option value="aqua2">Apartman Aqua 2</option>
+              <option value="spa3">Apartman Aqua Spa 3</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Broj gostiju</span>
+            <select id="heroGuests" name="gosti">
+              <option value="1">1 gost</option>
+              <option value="2" selected>2 gosta</option>
+              <option value="3">3 gosta</option>
+            </select>
+          </label>
+          <button class="btn btn-primary book-submit" type="submit">Proveri dostupnost</button>
+        </form>
+        <p class="hero-note">Prijava 13:00–23:30 · Odjava 08:00–11:00 · Direktan upit bez obaveze</p>
+      </div>
+    </section>
+
+    <section class="section apartments" id="apartmani">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Apartmani</h2>
+          <p>Tri spa apartmana sa đakuzijem i saunom u sobi. Cena po noći je ispod svake kartice.</p>
+        </div>
+        <div class="apt-grid">
+          <article class="apt-card">
+            <img src="images/apartman-aqua-1.jpg" width="1600" height="1068" alt="Apartman Aqua 1, spavaća soba sa đakuzijem u sobi">
+            <div class="apt-body">
+              <h3>Apartman Aqua 1</h3>
+              <p class="apt-spec">35 m² · do 2 osobe · privatni đakuzi i balkon</p>
+              <p class="apt-price">od 60 € <span>/ noć</span></p>
+              <div class="apt-actions">
+                <button class="btn btn-line" type="button" data-open="aqua1">Pogledaj apartman</button>
+                <button class="btn btn-primary" type="button" data-book="aqua1">Rezerviši</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="apt-card">
+            <img src="images/apartman-aqua-2.jpg" width="1600" height="1066" alt="Apartman Aqua 2, hidromasažni đakuzi pored prozora">
+            <div class="apt-body">
+              <h3>Apartman Aqua 2</h3>
+              <p class="apt-spec">42 m² · do 2 osobe · đakuzi, infracrvena sauna i terasa</p>
+              <p class="apt-price">od 75 € <span>/ noć</span></p>
+              <div class="apt-actions">
+                <button class="btn btn-line" type="button" data-open="aqua2">Pogledaj apartman</button>
+                <button class="btn btn-primary" type="button" data-book="aqua2">Rezerviši</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="apt-card">
+            <img src="images/apartman-aqua-spa-3.jpg" width="1600" height="1067" alt="Apartman Aqua Spa 3, veliki đakuzi i spavaći deo">
+            <div class="apt-body">
+              <h3>Apartman Aqua Spa 3</h3>
+              <p class="apt-spec">45 m² · do 2–3 osobe · veliki đakuzi, sauna i terasa</p>
+              <p class="apt-price">od 85 € <span>/ noć</span></p>
+              <div class="apt-actions">
+                <button class="btn btn-line" type="button" data-open="spa3">Pogledaj apartman</button>
+                <button class="btn btn-primary" type="button" data-book="spa3">Rezerviši</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="demo-price-note">Cene „od … € / noć“ su primer cena za ovaj demo sajt, ne zvanični cenovnik.</p>
+      </div>
+    </section>
+
+    <section class="section spa" id="spa">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Spa i sadržaj</h2>
+          <p>Đakuzi i sauna su u sobi, uz miran boravak i sve što treba za kraći odmor.</p>
+        </div>
+        <div class="spa-grid">
+          <article class="spa-item">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 13h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 13V8.5A2.5 2.5 0 0 1 9.5 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="16.2" r="0.8" fill="currentColor"/><circle cx="12" cy="16.2" r="0.8" fill="currentColor"/><circle cx="15" cy="16.2" r="0.8" fill="currentColor"/></svg>
+            </span>
+            <div>
+              <h3>Đakuzi u sobi</h3>
+              <p>Privatni hidromasažni đakuzi u apartmanu, samo za vaš boravak.</p>
+            </div>
+          </article>
+          <article class="spa-item">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 19V8m4.5 11V6M14 19V8m4.5 11V6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4 19h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>Sauna</h3>
+              <p>Sauna u apartmanu, uključujući infracrvenu saunu u Apartmanu Aqua 2.</p>
+            </div>
+          </article>
+          <article class="spa-item">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 11.5 12 5l7 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 10.5V19h10v-8.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10.5 19v-4.5h3V19" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <div>
+              <h3>Privatan ulaz i tišina</h3>
+              <p>Privatan ulaz i zvučna izolacija za miran boravak.</p>
+            </div>
+          </article>
+          <article class="spa-item">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 18h16M6 18V9h12v9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9V6h6v3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 13h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>Terasa i minibar</h3>
+              <p>Balkon ili terasa, minibar, aparat za kafu, bade-mantili i papuče.</p>
+            </div>
+          </article>
+        </div>
+        <ul class="amen-list">
+          <li>Besplatan Wi-Fi</li>
+          <li>Klima</li>
+          <li>Minibar</li>
+          <li>Aparat za kafu</li>
+          <li>Bade-mantili</li>
+          <li>Papuče</li>
+          <li>Privatan ulaz</li>
+          <li>Zvučna izolacija</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galerija">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Kratka galerija</h2>
+          <p>Đakuzi, sauna i enterijer spa apartmana.</p>
+        </div>
+        <div class="gal-grid">
+          <figure><img src="images/gal-djakuzi-latice.jpg" width="1600" height="1067" alt="Đakuzi u sobi sa cvećem i svećama"></figure>
+          <figure><img src="images/gal-djakuzi-plavi.jpg" width="1600" height="2240" alt="Hidromasažni đakuzi sa plavom vodom"></figure>
+          <figure><img src="images/gal-sauna.jpg" width="1600" height="1067" alt="Drvena sauna sa klupama"></figure>
+          <figure><img src="images/gal-sauna-klupa.jpg" width="1600" height="2400" alt="Unutrašnjost saune sa drvenim klupama"></figure>
+          <figure><img src="images/gal-djakuzi-soba.jpg" width="1600" height="2400" alt="Okrugli đakuzi u svetloj sobi"></figure>
+          <figure><img src="images/gal-hidromasaza.jpg" width="1400" height="2100" alt="Hidromasažna kada pored prozora"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="lokacija">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <div class="section-head left">
+            <h2>Lokacija i kontakt</h2>
+            <p>K Kompleks, Vuka Bojovića, 35000 Jagodina. Blizu centra, oko 1,6 km od centra i u blizini Akva-parka Jagodina.</p>
+          </div>
+          <dl class="info-list">
+            <div>
+              <dt>Adresa</dt>
+              <dd>K Kompleks, Vuka Bojovića, 35000 Jagodina, Srbija</dd>
+            </div>
+            <div>
+              <dt>Prijava</dt>
+              <dd>13:00 – 23:30</dd>
+            </div>
+            <div>
+              <dt>Odjava</dt>
+              <dd>08:00 – 11:00</dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd><a href="tel:+381638361026">+381 63 836 10 26</a></dd>
+            </div>
+          </dl>
+          <div class="contact-btns">
+            <a class="btn btn-wa" href="https://wa.me/381638361026" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-vb" href="viber://chat?number=%2B381638361026">Viber</a>
+            <a class="btn btn-line" href="tel:+381638361026">Pozovi</a>
+          </div>
+          <div class="map-wrap">
+            <iframe title="Mapa: AquaVista Apartments, K Kompleks, Vuka Bojovića, Jagodina" src="https://maps.google.com/maps?q=K%20Kompleks%2C%20Vuka%20Bojovi%C4%87a%2C%20Jagodina&amp;z=15&amp;output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <div class="inquiry" id="upit">
+          <h2>Brzi upit</h2>
+          <p class="inq-lead">Izaberite datume u traci na vrhu ili ovde, pa pošaljite upit preko WhatsApp-a, Vibera ili telefona.</p>
+          <form id="inqForm" novalidate>
+            <div class="inq-row">
+              <label class="field">
+                <span>Datum dolaska</span>
+                <input type="date" id="inqIn" name="dolazak">
+              </label>
+              <label class="field">
+                <span>Datum odlaska</span>
+                <input type="date" id="inqOut" name="odlazak">
+              </label>
+            </div>
+            <div class="inq-row">
+              <label class="field">
+                <span>Apartman</span>
+                <select id="inqApt" name="apartman">
+                  <option value="sva">Sva 3 apartmana</option>
+                  <option value="aqua1">Apartman Aqua 1</option>
+                  <option value="aqua2">Apartman Aqua 2</option>
+                  <option value="spa3">Apartman Aqua Spa 3</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Broj gostiju</span>
+                <select id="inqGuests" name="gosti">
+                  <option value="1">1 gost</option>
+                  <option value="2" selected>2 gosta</option>
+                  <option value="3">3 gosta</option>
+                </select>
+              </label>
+            </div>
+            <label class="field">
+              <span>Ime (opciono)</span>
+              <input type="text" id="inqName" name="ime" autocomplete="name" placeholder="Vaše ime">
+            </label>
+            <label class="field">
+              <span>Napomena (opciono)</span>
+              <textarea id="inqNote" name="napomena" rows="3" placeholder="Vreme dolaska, posebne želje…"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Pošalji upit</button>
+          </form>
+
+          <div class="summary" id="summary" hidden>
+            <h3>Vaš upit</h3>
+            <dl>
+              <div><dt>Dolazak</dt><dd id="sumIn">—</dd></div>
+              <div><dt>Odlazak</dt><dd id="sumOut">—</dd></div>
+              <div><dt>Apartman</dt><dd id="sumApt">—</dd></div>
+              <div><dt>Gosti</dt><dd id="sumGuests">—</dd></div>
+            </dl>
+            <p class="sum-msg" id="sumMsg"></p>
+            <div class="contact-btns">
+              <a class="btn btn-wa" id="sumWa" href="https://wa.me/381638361026" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn-vb" id="sumVb" href="viber://chat?number=%2B381638361026">Viber</a>
+              <a class="btn btn-line" id="sumTel" href="tel:+381638361026">Pozovi</a>
+            </div>
+            <p class="demo-price-note">Ovo je demo upit. Dostupnost potvrđuje AquaVista Apartments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>AquaVista Apartments</strong> · Jagodina</p>
+      <p>Demo sajt · WebGlow Studio · <a href="mailto:webglowstudio@outlook.com">webglowstudio@outlook.com</a></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="aptModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <button class="modal-close" type="button" data-close aria-label="Zatvori">×</button>
+      </div>
+      <img id="modalImg" src="images/apartman-aqua-1.jpg" alt="">
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalSpec"></p>
+        <p class="apt-price" id="modalPrice"></p>
+        <ul id="modalList"></ul>
+        <button class="btn btn-primary" type="button" id="modalBook">Rezerviši</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=1"></script>
+</body>
+</html>
